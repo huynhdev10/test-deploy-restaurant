@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f3ec;
+  color: #2b2118;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.hero {
+  min-height: 420px;
+  background: linear-gradient(135deg, #2b2118, #8b5e34);
+  color: white;
+  padding: 28px 8%;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  font-weight: 600;
+}
+
+.hero-content {
+  max-width: 680px;
+  padding-top: 72px;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+h1 {
+  font-size: 52px;
+  line-height: 1.1;
+  margin: 18px 0;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+button {
+  border: none;
+  background: #f7c873;
+  color: #2b2118;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 18px;
+}
+
+main {
+  width: min(1100px, 92%);
+  margin: -45px auto 60px;
+}
+
+.message {
+  background: white;
+  border-left: 6px solid #8b5e34;
+  padding: 16px 18px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  margin-bottom: 22px;
+}
+
+.section {
+  background: white;
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.section h2 {
+  margin-top: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card, .order {
+  border: 1px solid #eee0cd;
+  border-radius: 18px;
+  padding: 20px;
+  background: #fffaf3;
+}
+
+.card span {
+  color: #8b5e34;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-weight: 800;
+}
+
+.orders {
+  display: grid;
+  gap: 14px;
+}
+
+@media (max-width: 700px) {
+  nav {
+    align-items: flex-start;
+    gap: 16px;
+    flex-direction: column;
+  }
+
+  .nav-links {
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+}
